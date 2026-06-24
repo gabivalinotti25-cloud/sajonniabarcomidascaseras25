@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sajonnia Bar - Comida casera con delivery gratis en Sajonia</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f3f4f6;
+        }
+
+        /* DIV CONTENEDOR */
+        #contenedor {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #ffffff;
+        }
+
+        /* DIV MENU */
+        #menu {
+            background-color: #b91c1c;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        #menu h1 {
+            color: #ffffff;
+            font-size: 24px;
+            margin-right: 20px;
+        }
+
+        #menu nav {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        #menu a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 16px;
+        }
+
+        #menu a:hover {
+            text-decoration: underline;
+        }
+
+        /* DIV CONTENIDO */
+        #contenido {
+            padding: 0;
+        }
+
+        /* Banner principal */
+        .hero {
+            background-color: #1f2937;
+            color: #ffffff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #d1d5db;
+        }
+
+        .hero a {
+            display: inline-block;
+            padding: 12px 24px;
+            margin: 5px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn-rojo {
+            background-color: #b91c1c;
+            color: #ffffff;
+        }
+
+        .btn-rojo:hover {
+            background-color: #991b1b;
+        }
+
+        .btn-blanco {
+            background-color: #ffffff;
+            color: #1f2937;
+        }
+
+        .btn-blanco:hover {
+            background-color: #e5e7eb;
+        }
+
+        /* Sección de características */
+        .caracteristicas {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 50px 20px;
+            background-color: #f9fafb;
+        }
+
+        .tarjeta {
+            text-align: center;
+            max-width: 300px;
+            padding: 20px;
+            margin: 10px;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .tarjeta h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #b91c1c;
+        }
+
+        .tarjeta p {
+            font-size: 15px;
+            color: #555555;
+        }
+
+        /* Sección de pedido */
+        .cta {
+            background-color: #b91c1c;
+            color: #ffffff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .cta h2 {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .cta a {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #b91c1c;
+            padding: 12px 28px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .cta a:hover {
+            background-color: #e5e7eb;
+        }
+
+        /* DIV PIE */
+        #pie {
+            background-color: #111827;
+            color: #9ca3af;
+            text-align: center;
+            padding: 25px 20px;
+            font-size: 14px;
+        }
+
+        #pie a {
+            color: #f87171;
+            text-decoration: none;
+        }
+
+        #pie a:hover {
+            text-decoration: underline;
+        }
+
+        /* Adaptación para celulares */
+        @media (max-width: 600px) {
+            #menu {
+                justify-content: center;
+                text-align: center;
+            }
+
+            #menu h1 {
+                width: 100%;
+                margin: 0 0 10px 0;
+            }
+
+            #menu nav {
+                justify-content: center;
+            }
+
+            #menu a {
+                margin: 5px 10px;
+            }
+
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- DIV CONTENEDOR -->
+    <div id="contenedor">
+
+        <!-- DIV MENU -->
+        <div id="menu">
+            <h1>Sajonnia Bar</h1>
+
+            <nav>
+                <a href="https://www.google.com.py/maps/place/Sajonia,+Asunci%C3%B3n" target="_blank">Ubicación</a>
+                <a href="https://wa.me/0985150247" target="_blank">WhatsApp</a>
+                <a href="https://www.instagram.com/bar_sajonnia/" target="blank">Instagram</a>
+            </nav>
+        </div>
+
+        <!-- DIV CONTENIDO -->
+        <div id="contenido">
+
+            <div class="hero">
+                <h2>Hecho como en casa, para vos</h2>
+
+                <p>
+                    Comida casera de calidad con delivery gratis en Sajonia.
+                    Abierto de 8:00 a 12:00.
+                </p>
+
+                <a class="btn-rojo"
+                   href="https://www.google.com.py/maps/place/Sajonia,+Asunci%C3%B3n"
+                   target="_blank">
+                    Ver ubicación
+                </a>
+
+                <a class="btn-blanco"
+                   href="https://wa.me/0985150247"
+                   target="_blank">
+                    Pedir delivery
+                </a>
+            </div>
+
+            <div class="caracteristicas">
+
+                <div class="tarjeta">
+                    <h3>Hecho como en casa</h3>
+                    <p>
+                        Preparamos cada plato con ingredientes frescos
+                        y el sabor de la cocina casera.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Horario 8:00 - 12:00</h3>
+                    <p>
+                        Estamos abiertos de lunes a sábados para que
+                        disfrutes de un almuerzo delicioso.
+                    </p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Delivery gratis</h3>
+                    <p>
+                        Envío sin costo en toda la zona de Sajonia.
+                        Pedí fácilmente por WhatsApp.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="cta">
+                <h2>¿Listo para pedir?</h2>
+
+                <p>
+                    Contactanos por WhatsApp y recibí tu pedido.
+                    Delivery gratis en Sajonia.
+                </p>
+
+                <a href="https://wa.me/0985150247" target="_blank">
+                    Pedir por WhatsApp
+                </a>
+            </div>
+
+        </div>
+
+        <!-- DIV PIE -->
+        <div id="pie">
+            <p>&copy; 2026 Sajonnia Bar - Sajonia, Asunción, Paraguay</p>
+
+            <p>
+                Seguinos en
+                <a href="https://www.instagram.com/bar_sajonnia/" target="_blank">Instagram</a>
+                |
+                <a href="https://www.facebook.com/SajonniaBarComidasyTragos" target="_blank">Facebook</a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
